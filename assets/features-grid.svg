@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="100%" height="100%" role="img" aria-label="3D feature cards grid for Windows IT Support Toolkit">
+  <defs>
+    <linearGradient id="bgF" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05060D"/>
+      <stop offset="50%" stop-color="#0B0E24"/>
+      <stop offset="100%" stop-color="#110924"/>
+    </linearGradient>
+    <linearGradient id="fCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#131938" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#080B1A" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="acc1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5FF"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <linearGradient id="acc2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#00F5FF"/>
+    </linearGradient>
+    <filter id="fg" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, monospace; }
+      @keyframes shimmer {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+      .sh1 { animation: shimmer 3.0s ease-in-out infinite; }
+      .sh2 { animation: shimmer 3.0s ease-in-out infinite 0.5s; }
+      .sh3 { animation: shimmer 3.0s ease-in-out infinite 1.0s; }
+      .sh4 { animation: shimmer 3.0s ease-in-out infinite 1.5s; }
+      .sh5 { animation: shimmer 3.0s ease-in-out infinite 2.0s; }
+      .sh6 { animation: shimmer 3.0s ease-in-out infinite 2.5s; }
+    </style>
+  </defs>
+
+  <rect x="6" y="6" width="1188" height="428" rx="22" fill="url(#bgF)" stroke="#2563EB" stroke-opacity="0.32" stroke-width="1.5"/>
+
+  <!-- Section Row 1 -->
+  <!-- Feature 1 -->
+  <g transform="translate(34,34)">
+    <!-- 3D Depth Back Plate -->
+    <rect x="6" y="8" width="356" height="174" rx="16" fill="#00F5FF" fill-opacity="0.08"/>
+    <rect x="0" y="0" width="356" height="174" rx="16" fill="url(#fCard)" stroke="#00F5FF" stroke-opacity="0.38" stroke-width="1.2"/>
+    <rect x="0" y="0" width="356" height="4" rx="2" fill="url(#acc1)" class="sh1" filter="url(#fg)"/>
+    <rect x="22" y="24" width="44" height="44" rx="12" fill="#00F5FF" fill-opacity="0.12" stroke="#00F5FF" stroke-opacity="0.5"/>
+    <rect x="33" y="36" width="22" height="18" rx="3" fill="none" stroke="#67E8F9" stroke-width="2"/>
+    <path d="M37,43 L41,46 L37,49 M44,49 L50,49" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+    <text x="80" y="42" class="sans" font-size="18" font-weight="700" fill="#F8FAFC">Interactive CMD GUI</text>
+    <text x="80" y="60" class="mono" font-size="11" fill="#38BDF8">IT-Support-GUI.bat</text>
+    <text x="22" y="102" class="sans" font-size="13.5" fill="#CBD5E1">Color-coded 15-category menu with</text>
+    <text x="22" y="122" class="sans" font-size="13.5" fill="#CBD5E1">numbered navigation, tool search,</text>
+    <text x="22" y="142" class="sans" font-size="13.5" fill="#94A3B8">[ADMIN] badges, and live status bar.</text>
+    <path d="M332,162 L344,162 L344,150" fill="none" stroke="#00F5FF" stroke-width="1.8" opacity="0.7"/>
+  </g>
+
+  <!-- Feature 2 -->
+  <g transform="translate(422,34)">
+    <rect x="6" y="8" width="356" height="174" rx="16" fill="#A855F7" fill-opacity="0.09"/>
+    <rect x="0" y="0" width="356" height="174" rx="16" fill="url(#fCard)" stroke="#A855F7" stroke-opacity="0.40" stroke-width="1.2"/>
+    <rect x="0" y="0" width="356" height="4" rx="2" fill="url(#acc2)" class="sh2" filter="url(#fg)"/>
+    <rect x="22" y="24" width="44" height="44" rx="12" fill="#A855F7" fill-opacity="0.14" stroke="#C084FC" stroke-opacity="0.5"/>
+    <rect x="33" y="35" width="9" height="9" rx="2" fill="#C084FC"/>
+    <rect x="46" y="35" width="9" height="9" rx="2" fill="#00F5FF"/>
+    <rect x="33" y="48" width="9" height="9" rx="2" fill="#38BDF8"/>
+    <rect x="46" y="48" width="9" height="9" rx="2" fill="#818CF8"/>
+    <text x="80" y="42" class="sans" font-size="18" font-weight="700" fill="#F8FAFC">110 Standalone Tools</text>
+    <text x="80" y="60" class="mono" font-size="11" fill="#C084FC">15 Enterprise Modules</text>
+    <text x="22" y="102" class="sans" font-size="13.5" fill="#CBD5E1">Every script executes independently</text>
+    <text x="22" y="122" class="sans" font-size="13.5" fill="#CBD5E1">or inside the GUI, with optional</text>
+    <text x="22" y="142" class="sans" font-size="13.5" fill="#94A3B8">/nopause flag for fast batch triage.</text>
+    <path d="M332,162 L344,162 L344,150" fill="none" stroke="#C084FC" stroke-width="1.8" opacity="0.7"/>
+  </g>
+
+  <!-- Feature 3 -->
+  <g transform="translate(810,34)">
+    <rect x="6" y="8" width="356" height="174" rx="16" fill="#2563EB" fill-opacity="0.10"/>
+    <rect x="0" y="0" width="356" height="174" rx="16" fill="url(#fCard)" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1.2"/>
+    <rect x="0" y="0" width="356" height="4" rx="2" fill="url(#acc1)" class="sh3" filter="url(#fg)"/>
+    <rect x="22" y="24" width="44" height="44" rx="12" fill="#2563EB" fill-opacity="0.16" stroke="#60A5FA" stroke-opacity="0.5"/>
+    <path d="M35,36 L47,36 L53,42 L53,58 L35,58 Z" fill="none" stroke="#93C5FD" stroke-width="2" stroke-linejoin="round"/>
+    <line x1="39" y1="47" x2="49" y2="47" stroke="#00F5FF" stroke-width="2" stroke-linecap="round"/>
+    <line x1="39" y1="52" x2="46" y2="52" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+    <text x="80" y="42" class="sans" font-size="18" font-weight="700" fill="#F8FAFC">Automatic Logging</text>
+    <text x="80" y="60" class="mono" font-size="11" fill="#60A5FA">Logs\*.log</text>
+    <text x="22" y="102" class="sans" font-size="13.5" fill="#CBD5E1">Mirrors live output and stdout/stderr</text>
+    <text x="22" y="122" class="sans" font-size="13.5" fill="#CBD5E1">to locale-safe timestamped logs with</text>
+    <text x="22" y="142" class="sans" font-size="13.5" fill="#94A3B8">computer name, user, and exit codes.</text>
+    <path d="M332,162 L344,162 L344,150" fill="none" stroke="#38BDF8" stroke-width="1.8" opacity="0.7"/>
+  </g>
+
+  <!-- Section Row 2 -->
+  <!-- Feature 4 -->
+  <g transform="translate(34,234)">
+    <rect x="6" y="8" width="356" height="174" rx="16" fill="#A855F7" fill-opacity="0.09"/>
+    <rect x="0" y="0" width="356" height="174" rx="16" fill="url(#fCard)" stroke="#A855F7" stroke-opacity="0.38" stroke-width="1.2"/>
+    <rect x="0" y="0" width="356" height="4" rx="2" fill="url(#acc2)" class="sh4" filter="url(#fg)"/>
+    <rect x="22" y="24" width="44" height="44" rx="12" fill="#A855F7" fill-opacity="0.14" stroke="#C084FC" stroke-opacity="0.5"/>
+    <rect x="35" y="44" width="18" height="14" rx="3" fill="none" stroke="#E9D5FF" stroke-width="2"/>
+    <path d="M39,44 L39,40 C39,36.5 49,36.5 49,40 L49,44" fill="none" stroke="#00F5FF" stroke-width="2"/>
+    <text x="80" y="42" class="sans" font-size="18" font-weight="700" fill="#F8FAFC">Safe Elevation Gates</text>
+    <text x="80" y="60" class="mono" font-size="11" fill="#C084FC">net session &gt;nul 2&gt;&amp;1</text>
+    <text x="22" y="102" class="sans" font-size="13.5" fill="#CBD5E1">Detects Administrator vs Standard</text>
+    <text x="22" y="122" class="sans" font-size="13.5" fill="#CBD5E1">User dynamically, never auto-elevates</text>
+    <text x="22" y="142" class="sans" font-size="13.5" fill="#94A3B8">silently, and confirms destructive ops.</text>
+    <path d="M332,162 L344,162 L344,150" fill="none" stroke="#C084FC" stroke-width="1.8" opacity="0.7"/>
+  </g>
+
+  <!-- Feature 5 -->
+  <g transform="translate(422,234)">
+    <rect x="6" y="8" width="356" height="174" rx="16" fill="#00F5FF" fill-opacity="0.08"/>
+    <rect x="0" y="0" width="356" height="174" rx="16" fill="url(#fCard)" stroke="#00F5FF" stroke-opacity="0.38" stroke-width="1.2"/>
+    <rect x="0" y="0" width="356" height="4" rx="2" fill="url(#acc1)" class="sh5" filter="url(#fg)"/>
+    <rect x="22" y="24" width="44" height="44" rx="12" fill="#00F5FF" fill-opacity="0.12" stroke="#00F5FF" stroke-opacity="0.5"/>
+    <circle cx="44" cy="46" r="11" fill="none" stroke="#67E8F9" stroke-width="2"/>
+    <path d="M39,46 L42.5,49.5 L49.5,42" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="80" y="42" class="sans" font-size="18" font-weight="700" fill="#F8FAFC">Input Validation</text>
+    <text x="80" y="60" class="mono" font-size="11" fill="#38BDF8">findstr /r /c: Allowlist</text>
+    <text x="22" y="102" class="sans" font-size="13.5" fill="#CBD5E1">Sanitizes hostnames, DNS servers,</text>
+    <text x="22" y="122" class="sans" font-size="13.5" fill="#CBD5E1">counts, and search queries to block</text>
+    <text x="22" y="142" class="sans" font-size="13.5" fill="#94A3B8">CMD metacharacters and bad inputs.</text>
+    <path d="M332,162 L344,162 L344,150" fill="none" stroke="#00F5FF" stroke-width="1.8" opacity="0.7"/>
+  </g>
+
+  <!-- Feature 6 -->
+  <g transform="translate(810,234)">
+    <rect x="6" y="8" width="356" height="174" rx="16" fill="#2563EB" fill-opacity="0.10"/>
+    <rect x="0" y="0" width="356" height="174" rx="16" fill="url(#fCard)" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1.2"/>
+    <rect x="0" y="0" width="356" height="4" rx="2" fill="url(#acc2)" class="sh6" filter="url(#fg)"/>
+    <rect x="22" y="24" width="44" height="44" rx="12" fill="#2563EB" fill-opacity="0.16" stroke="#60A5FA" stroke-opacity="0.5"/>
+    <rect x="34" y="36" width="9" height="9" fill="#38BDF8"/>
+    <rect x="45" y="36" width="9" height="9" fill="#00F5FF"/>
+    <rect x="34" y="47" width="9" height="9" fill="#818CF8"/>
+    <rect x="45" y="47" width="9" height="9" fill="#C084FC"/>
+    <text x="80" y="42" class="sans" font-size="18" font-weight="700" fill="#F8FAFC">Win 10 &amp; 11 Ready</text>
+    <text x="80" y="60" class="mono" font-size="11" fill="#60A5FA">No WMIC • Pure ASCII CRLF</text>
+    <text x="22" y="102" class="sans" font-size="13.5" fill="#CBD5E1">Engineered for Win10 1809-22H2 and</text>
+    <text x="22" y="122" class="sans" font-size="13.5" fill="#CBD5E1">Win11 21H2-25H2+ with New Teams,</text>
+    <text x="22" y="142" class="sans" font-size="13.5" fill="#94A3B8">pnputil, typeperf, and DisplayVersion.</text>
+    <path d="M332,162 L344,162 L344,150" fill="none" stroke="#38BDF8" stroke-width="1.8" opacity="0.7"/>
+  </g>
+</svg>

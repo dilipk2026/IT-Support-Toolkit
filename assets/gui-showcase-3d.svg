@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="100%" height="100%" role="img" aria-label="Premium 3D graphical UI dashboard preview for Windows IT Support Toolkit">
+  <defs>
+    <linearGradient id="uBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#04050C"/>
+      <stop offset="50%" stop-color="#0A0E24"/>
+      <stop offset="100%" stop-color="#140728"/>
+    </linearGradient>
+    <radialGradient id="uSpot" cx="52%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#00F5FF" stop-opacity="0.16"/>
+      <stop offset="48%" stop-color="#7C3AED" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#04050C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="uBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F5FF" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="uGlass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111837" stop-opacity="0.94"/>
+      <stop offset="100%" stop-color="#070A18" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="uActive" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5FF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="uSpark1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00F5FF" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#00F5FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="uSpark2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.40"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="uScanRow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5FF" stop-opacity="0.02"/>
+      <stop offset="50%" stop-color="#00F5FF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.04"/>
+    </linearGradient>
+    <filter id="uShadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#00F5FF" flood-opacity="0.16"/>
+    </filter>
+    <filter id="uGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, monospace; }
+      @keyframes curBlink { 0%,49%{opacity:1;} 50%,100%{opacity:0;} }
+      @keyframes toastFloat { 0%,100%{transform:translate(822px,446px);} 50%{transform:translate(822px,438px);} }
+      @keyframes liveDot { 0%,100%{opacity:1;} 50%{opacity:0.3;} }
+      @keyframes deckFloat { 0%,100%{transform:translate(46px,32px);} 50%{transform:translate(46px,26px);} }
+      .cur { animation: curBlink 0.9s steps(1) infinite; }
+      .toast { animation: toastFloat 4.2s ease-in-out infinite; }
+      .ldot { animation: liveDot 1.6s ease-in-out infinite; }
+      .deck { animation: deckFloat 5.5s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Outer Showcase Frame -->
+  <rect x="6" y="6" width="1188" height="548" rx="24" fill="url(#uBg)" stroke="#2563EB" stroke-opacity="0.30" stroke-width="1.5"/>
+  <rect x="6" y="6" width="1188" height="548" rx="24" fill="url(#uSpot)"/>
+
+  <!-- 3D Backplate Layer (Perspective Depth) -->
+  <rect x="62" y="48" width="1096" height="476" rx="22" fill="#7C3AED" fill-opacity="0.10" stroke="#A855F7" stroke-opacity="0.22"/>
+  <rect x="54" y="40" width="1104" height="478" rx="22" fill="#00F5FF" fill-opacity="0.06" stroke="#00F5FF" stroke-opacity="0.18"/>
+
+  <!-- Main Floating Glass Dashboard Window -->
+  <g class="deck" filter="url(#uShadow)">
+    <rect x="0" y="0" width="1108" height="480" rx="20" fill="url(#uGlass)" stroke="url(#uBorder)" stroke-width="1.8"/>
+
+    <!-- Top HUD Chrome Bar -->
+    <rect x="1" y="1" width="1106" height="52" rx="19" fill="#0B1026"/>
+    <line x1="1" y1="53" x2="1107" y2="53" stroke="#3B82F6" stroke-opacity="0.32"/>
+    <circle cx="26" cy="27" r="6" fill="#F43F5E"/>
+    <circle cx="46" cy="27" r="6" fill="#F59E0B"/>
+    <circle cx="66" cy="27" r="6" fill="#10B981"/>
+
+    <!-- Brand Pill in Header -->
+    <rect x="94" y="14" width="248" height="26" rx="8" fill="#00F5FF" fill-opacity="0.08" stroke="#00F5FF" stroke-opacity="0.35"/>
+    <text x="110" y="31" class="mono" font-size="11.5" font-weight="700" fill="#E0F2FE">&gt;_ IT-Support-GUI.bat</text>
+    <text x="276" y="31" class="mono" font-size="10.5" fill="#00F5FF">v1.0.0</text>
+
+    <!-- Live Status Pills Right -->
+    <rect x="650" y="14" width="150" height="26" rx="13" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.35"/>
+    <text x="725" y="31" text-anchor="middle" class="mono" font-size="10.5" fill="#BAE6FD">WIN 11 PRO 24H2</text>
+
+    <rect x="812" y="14" width="154" height="26" rx="13" fill="#10B981" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.5"/>
+    <circle class="ldot" cx="830" cy="27" r="4" fill="#34D399" filter="url(#uGlow)"/>
+    <text x="896" y="31" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#6EE7B7">ADMINISTRATOR</text>
+
+    <rect x="978" y="14" width="110" height="26" rx="13" fill="#A855F7" fill-opacity="0.14" stroke="#C084FC" stroke-opacity="0.48"/>
+    <text x="1033" y="31" text-anchor="middle" class="mono" font-size="10.5" fill="#E9D5FF">112 .BAT</text>
+
+    <!-- Left Glass Sidebar Navigation -->
+    <rect x="1" y="54" width="232" height="425" fill="#070A18" fill-opacity="0.88"/>
+    <line x1="233" y1="54" x2="233" y2="479" stroke="#3B82F6" stroke-opacity="0.25"/>
+    <text x="20" y="84" class="mono" font-size="10" font-weight="700" letter-spacing="1.4" fill="#64748B">MODULES (15)</text>
+
+    <!-- Active Highlight -->
+    <rect x="12" y="96" width="208" height="34" rx="9" fill="url(#uActive)" stroke="#00F5FF" stroke-opacity="0.45"/>
+    <rect x="12" y="102" width="3.5" height="22" rx="2" fill="#00F5FF" filter="url(#uGlow)"/>
+    <text x="28" y="117" class="mono" font-size="11.5" font-weight="700" fill="#FFFFFF">[02] Network</text>
+    <text x="196" y="117" text-anchor="end" class="mono" font-size="10.5" fill="#00F5FF">15</text>
+
+    <g class="mono" font-size="11.2" fill="#94A3B8">
+      <text x="28" y="152">[01] System Info</text><text x="196" y="152" text-anchor="end" fill="#475569">10</text>
+      <text x="28" y="182">[03] Disk &amp; Storage</text><text x="196" y="182" text-anchor="end" fill="#475569">07</text>
+      <text x="28" y="212">[04] Maintenance</text><text x="196" y="212" text-anchor="end" fill="#475569">09</text>
+      <text x="28" y="242">[05] Software &amp; Apps</text><text x="196" y="242" text-anchor="end" fill="#475569">07</text>
+      <text x="28" y="272">[06] User Accounts</text><text x="196" y="272" text-anchor="end" fill="#475569">07</text>
+      <text x="28" y="302">[07] Printers</text><text x="196" y="302" text-anchor="end" fill="#475569">07</text>
+      <text x="28" y="332">[08] Security &amp; AV</text><text x="196" y="332" text-anchor="end" fill="#475569">07</text>
+      <text x="28" y="362">[11] Hardware Diag</text><text x="196" y="362" text-anchor="end" fill="#475569">08</text>
+      <text x="28" y="392">[13] Active Dir</text><text x="196" y="392" text-anchor="end" fill="#475569">05</text>
+      <text x="28" y="422">[14] Microsoft 365</text><text x="196" y="422" text-anchor="end" fill="#475569">05</text>
+      <text x="28" y="452" fill="#C084FC">[15] Helpdesk Tools</text><text x="196" y="452" text-anchor="end" fill="#A855F7">08</text>
+    </g>
+
+    <!-- Main Right Area: Top 4 Mini Telemetry Cards -->
+    <g transform="translate(254,72)">
+      <!-- Card 1: CPU -->
+      <rect x="0" y="0" width="198" height="92" rx="13" fill="#0B1126" stroke="#00F5FF" stroke-opacity="0.32"/>
+      <text x="16" y="24" class="mono" font-size="10" fill="#7DD3FC">CPU (typeperf)</text>
+      <text x="16" y="48" class="sans" font-size="22" font-weight="800" fill="#FFFFFF">14<tspan font-size="13" fill="#00F5FF">%</tspan></text>
+      <path d="M16,78 L42,72 L68,75 L94,62 L120,66 L146,56 L172,62 L182,58 L182,82 L16,82 Z" fill="url(#uSpark1)"/>
+      <polyline points="16,78 42,72 68,75 94,62 120,66 146,56 172,62 182,58" fill="none" stroke="#00F5FF" stroke-width="2" stroke-linecap="round"/>
+
+      <!-- Card 2: RAM -->
+      <rect x="212" y="0" width="198" height="92" rx="13" fill="#0B1126" stroke="#A855F7" stroke-opacity="0.34"/>
+      <text x="228" y="24" class="mono" font-size="10" fill="#E9D5FF">RAM COMMITTED</text>
+      <text x="228" y="48" class="sans" font-size="22" font-weight="800" fill="#FFFFFF">42<tspan font-size="13" fill="#C084FC">%</tspan></text>
+      <path d="M228,78 L254,68 L280,66 L306,62 L332,64 L358,58 L384,60 L394,55 L394,82 L228,82 Z" fill="url(#uSpark2)"/>
+      <polyline points="228,78 254,68 280,66 306,62 332,64 358,58 384,60 394,55" fill="none" stroke="#C084FC" stroke-width="2" stroke-linecap="round"/>
+
+      <!-- Card 3: Ping -->
+      <rect x="424" y="0" width="198" height="92" rx="13" fill="#0B1126" stroke="#10B981" stroke-opacity="0.34"/>
+      <text x="440" y="24" class="mono" font-size="10" fill="#6EE7B7">ICMP LATENCY</text>
+      <text x="440" y="48" class="sans" font-size="22" font-weight="800" fill="#FFFFFF">&lt;1<tspan font-size="13" fill="#34D399"> ms</tspan></text>
+      <text x="440" y="72" class="mono" font-size="10.5" fill="#94A3B8">0% packet loss</text>
+
+      <!-- Card 4: Security -->
+      <rect x="636" y="0" width="198" height="92" rx="13" fill="#0B1126" stroke="#3B82F6" stroke-opacity="0.34"/>
+      <text x="652" y="24" class="mono" font-size="10" fill="#93C5FD">POSTURE CHECK</text>
+      <text x="652" y="48" class="sans" font-size="19" font-weight="800" fill="#34D399">PROTECTED</text>
+      <text x="652" y="72" class="mono" font-size="10" fill="#94A3B8">Defender &amp; FW: ON</text>
+    </g>
+
+    <!-- Central Interactive CMD Menu Panel -->
+    <g transform="translate(254,182)">
+      <rect x="0" y="0" width="834" height="278" rx="15" fill="#040712" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1.3"/>
+      <rect x="1" y="1" width="832" height="32" rx="14" fill="#0C1430"/>
+      <text x="18" y="21" class="mono" font-size="11" font-weight="700" fill="#00F5FF">CATEGORY 02  //  NETWORK TROUBLESHOOTING</text>
+      <text x="814" y="21" text-anchor="end" class="mono" font-size="10" fill="#64748B">Logs\dns_flush_*.log</text>
+
+      <!-- Animated Scanner Row Highlight -->
+      <rect x="12" y="44" width="810" height="24" rx="5" fill="url(#uScanRow)">
+        <animate attributeName="y" values="44;212;44" dur="6.4s" repeatCount="indefinite"/>
+      </rect>
+
+      <!-- Interactive Utility Rows -->
+      <g class="mono" font-size="11.5">
+        <text x="22" y="60" fill="#38BDF8">[01] ip_configuration.bat</text><text x="312" y="60" fill="#94A3B8">Full TCP/IP configuration via ipconfig /all</text>
+        <text x="22" y="84" fill="#FBBF24">[02] ip_release.bat [ADMIN]</text><text x="312" y="84" fill="#94A3B8">Release DHCP IPv4 lease (YES confirmation)</text>
+        <text x="22" y="108" fill="#FBBF24">[03] ip_renew.bat [ADMIN]</text><text x="312" y="108" fill="#94A3B8">Renew DHCP IPv4 lease and display updated IP</text>
+        <text x="22" y="132" fill="#00F5FF" font-weight="700">[04] dns_flush.bat</text><text x="312" y="132" fill="#E0F2FE">Clear local Windows DNS resolver cache</text>
+        <text x="22" y="156" fill="#38BDF8">[05] dns_lookup.bat</text><text x="312" y="156" fill="#94A3B8">Validated nslookup hostname/IP resolver</text>
+        <text x="22" y="180" fill="#38BDF8">[06] ping_test.bat</text><text x="312" y="180" fill="#94A3B8">Configurable ICMP ping (1-100 packets)</text>
+        <text x="22" y="204" fill="#C084FC">[10] wifi_information.bat</text><text x="312" y="204" fill="#94A3B8">WLAN signal, SSID, channel &amp; driver info</text>
+        <text x="22" y="228" fill="#C084FC">[11] wifi_profiles_list.bat</text><text x="312" y="228" fill="#94A3B8">Profile names only (zero key extraction)</text>
+
+        <line x1="16" y1="242" x2="818" y2="242" stroke="#1E293B"/>
+        <text x="22" y="262" fill="#F8FAFC">[B] Back   [S] Search   [X] Exit   &gt; Select utility: <tspan fill="#00F5FF">04</tspan></text>
+        <rect class="cur" x="424" y="249" width="8" height="16" rx="1" fill="#00F5FF"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Floating 3D Glass Toast Notification -->
+  <g class="toast" filter="url(#uShadow)">
+    <rect x="0" y="0" width="332" height="66" rx="14" fill="#071522" fill-opacity="0.96" stroke="#10B981" stroke-opacity="0.72" stroke-width="1.5"/>
+    <circle cx="28" cy="33" r="12" fill="#10B981" fill-opacity="0.18" stroke="#34D399" stroke-width="1.5"/>
+    <path d="M23,33 L26.5,36.5 L33,29" fill="none" stroke="#6EE7B7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="50" y="27" class="mono" font-size="11.5" font-weight="700" fill="#6EE7B7">[SUCCESS] dns_flush.bat</text>
+    <text x="50" y="47" class="mono" font-size="10.2" fill="#94A3B8">Exit Code 0  •  Logged to Logs\</text>
+  </g>
+</svg>

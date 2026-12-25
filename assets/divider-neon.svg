@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 26" width="100%" height="100%" role="img" aria-label="Glowing neon separator line">
+  <defs>
+    <linearGradient id="lineG" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#05060D" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#7C3AED" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#00F5FF" stop-opacity="1"/>
+      <stop offset="80%" stop-color="#2563EB" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#05060D" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="orbG" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="35%" stop-color="#00F5FF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="0" y="12" width="1200" height="2" fill="url(#lineG)" filter="url(#glow)"/>
+  <ellipse cx="600" cy="13" rx="64" ry="5" fill="url(#orbG)" filter="url(#glow)">
+    <animate attributeName="cx" values="120;1080;120" dur="6.5s" repeatCount="indefinite"/>
+  </ellipse>
+  <circle cx="600" cy="13" r="2.2" fill="#FFFFFF">
+    <animate attributeName="cx" values="120;1080;120" dur="6.5s" repeatCount="indefinite"/>
+  </circle>
+</svg>

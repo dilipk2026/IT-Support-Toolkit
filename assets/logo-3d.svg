@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="100%" height="100%" role="img" aria-label="3D animated futuristic IT Support Toolkit holographic logo">
+  <defs>
+    <linearGradient id="lBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#04050B"/>
+      <stop offset="50%" stop-color="#0B0E26"/>
+      <stop offset="100%" stop-color="#17082E"/>
+    </linearGradient>
+    <radialGradient id="lAura" cx="50%" cy="46%" r="44%">
+      <stop offset="0%" stop-color="#00F5FF" stop-opacity="0.34"/>
+      <stop offset="40%" stop-color="#7C3AED" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#04050B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lPrismTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#67E8F9"/>
+      <stop offset="55%" stop-color="#00F5FF"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="lPrismLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="lPrismRight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9333EA"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <linearGradient id="lRingGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5FF"/>
+      <stop offset="50%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+    <linearGradient id="lWordGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="42%" stop-color="#00F5FF"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+    <linearGradient id="lBeam" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#00F5FF" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#00F5FF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="lCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="40%" stop-color="#00F5FF"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="lGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="lSoft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.5"/>
+    </filter>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, monospace; }
+      @keyframes levitate {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-10px); }
+      }
+      @keyframes spinCW {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes spinCCW {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
+      }
+      @keyframes pulseCore {
+        0%, 100% { transform: scale(0.92); opacity: 0.72; }
+        50% { transform: scale(1.16); opacity: 1; }
+      }
+      @keyframes twk {
+        0%, 100% { opacity: 0.2; }
+        50% { opacity: 1; }
+      }
+      .lev { animation: levitate 4.4s ease-in-out infinite; }
+      .gy1 { transform-origin: 450px 146px; animation: spinCW 16s linear infinite; }
+      .gy2 { transform-origin: 450px 146px; animation: spinCCW 22s linear infinite; }
+      .core { transform-origin: 450px 146px; animation: pulseCore 2.8s ease-in-out infinite; }
+      .tw1 { animation: twk 2.8s infinite; }
+      .tw2 { animation: twk 3.6s infinite 0.8s; }
+      .tw3 { animation: twk 2.4s infinite 1.4s; }
+    </style>
+  </defs>
+
+  <!-- Card Frame -->
+  <rect x="8" y="8" width="884" height="344" rx="26" fill="url(#lBg)" stroke="url(#lRingGrad)" stroke-width="1.8"/>
+  <rect x="8" y="8" width="884" height="344" rx="26" fill="url(#lAura)"/>
+
+  <!-- HUD Corner Brackets -->
+  <path d="M28,54 L28,28 L54,28" fill="none" stroke="#00F5FF" stroke-width="2" stroke-opacity="0.75"/>
+  <path d="M872,54 L872,28 L846,28" fill="none" stroke="#C084FC" stroke-width="2" stroke-opacity="0.75"/>
+  <path d="M28,306 L28,332 L54,332" fill="none" stroke="#C084FC" stroke-width="2" stroke-opacity="0.75"/>
+  <path d="M872,306 L872,332 L846,332" fill="none" stroke="#00F5FF" stroke-width="2" stroke-opacity="0.75"/>
+
+  <!-- Subtle Starfield -->
+  <circle class="tw1" cx="120" cy="76" r="2" fill="#00F5FF"/>
+  <circle class="tw2" cx="215" cy="240" r="1.8" fill="#C084FC"/>
+  <circle class="tw3" cx="780" cy="84" r="2.2" fill="#38BDF8"/>
+  <circle class="tw1" cx="720" cy="248" r="1.8" fill="#00F5FF"/>
+  <circle class="tw2" cx="152" cy="166" r="1.5" fill="#FFFFFF"/>
+  <circle class="tw3" cx="754" cy="176" r="1.6" fill="#C084FC"/>
+
+  <!-- Holographic Projector Base & Rising Beam -->
+  <polygon points="344,256 556,256 512,130 388,130" fill="url(#lBeam)"/>
+  <ellipse cx="450" cy="256" rx="116" ry="20" fill="#00F5FF" fill-opacity="0.16" stroke="#00F5FF" stroke-opacity="0.55" stroke-width="1.2"/>
+  <ellipse cx="450" cy="256" rx="82" ry="12" fill="none" stroke="#A855F7" stroke-opacity="0.65" stroke-width="1.2" stroke-dasharray="10 6">
+    <animate attributeName="rx" values="82;94;82" dur="4.4s" repeatCount="indefinite"/>
+  </ellipse>
+  <ellipse cx="450" cy="256" rx="44" ry="7" fill="#00F5FF" opacity="0.4" filter="url(#lSoft)"/>
+
+  <!-- 3D Gyroscope Rings -->
+  <g class="gy1">
+    <ellipse cx="450" cy="146" rx="122" ry="44" fill="none" stroke="#00F5FF" stroke-opacity="0.55" stroke-width="1.8" transform="rotate(-18 450 146)"/>
+    <circle cx="572" cy="146" r="4.5" fill="#FFFFFF" filter="url(#lGlow)" transform="rotate(-18 450 146)"/>
+  </g>
+  <g class="gy2">
+    <ellipse cx="450" cy="146" rx="126" ry="46" fill="none" stroke="#C084FC" stroke-opacity="0.52" stroke-width="1.6" stroke-dasharray="14 8" transform="rotate(24 450 146)"/>
+    <circle cx="324" cy="146" r="4" fill="#00F5FF" filter="url(#lGlow)" transform="rotate(24 450 146)"/>
+  </g>
+
+  <!-- Central Pulsing Energy Core Aura -->
+  <circle cx="450" cy="146" r="64" fill="url(#lCore)" class="core"/>
+
+  <!-- Levitating 3D Isometric Cube + Outer Hex Shield -->
+  <g class="lev">
+    <!-- Translucent Outer Glass Hex Frame -->
+    <polygon points="450,52 532,99 532,193 450,240 368,193 368,99" fill="#00F5FF" fill-opacity="0.04" stroke="#67E8F9" stroke-opacity="0.45" stroke-width="1.4"/>
+
+    <!-- Top Face -->
+    <polygon points="450,74 514,111 450,148 386,111" fill="url(#lPrismTop)" stroke="#A5F3FC" stroke-width="1.6"/>
+    <!-- Left Face -->
+    <polygon points="386,111 450,148 450,222 386,185" fill="url(#lPrismLeft)" stroke="#38BDF8" stroke-width="1.6"/>
+    <!-- Right Face -->
+    <polygon points="514,111 450,148 450,222 514,185" fill="url(#lPrismRight)" stroke="#C084FC" stroke-width="1.6"/>
+
+    <!-- Glowing Inner Seam Edges -->
+    <line x1="450" y1="148" x2="450" y2="222" stroke="#00F5FF" stroke-width="2.4" filter="url(#lGlow)"/>
+    <line x1="386" y1="111" x2="450" y2="148" stroke="#67E8F9" stroke-width="1.8"/>
+    <line x1="514" y1="111" x2="450" y2="148" stroke="#E9D5FF" stroke-width="1.8"/>
+
+    <!-- Terminal Prompt Glyph on Top Face -->
+    <g transform="translate(450,111) skewX(-22) scale(0.86,0.58)">
+      <path d="M-24,-14 L-4,0 L-24,14" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="4" y1="14" x2="26" y2="14" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+    </g>
+
+    <!-- Left Face 3D Diagnostic Bars -->
+    <line x1="402" y1="142" x2="436" y2="162" stroke="#00F5FF" stroke-width="3" stroke-linecap="round"/>
+    <line x1="402" y1="158" x2="428" y2="173" stroke="#7DD3FC" stroke-width="2.4" stroke-linecap="round" opacity="0.85"/>
+    <line x1="402" y1="173" x2="434" y2="191" stroke="#3B82F6" stroke-width="2.4" stroke-linecap="round" opacity="0.72"/>
+
+    <!-- Right Face Shield Checkmark -->
+    <path d="M482,144 L498,151 L498,166 C498,179 490,187 482,191 C474,187 466,179 466,166 L466,151 Z" fill="#00F5FF" fill-opacity="0.20" stroke="#A5F3FC" stroke-width="1.8"/>
+    <path d="M475,167 L480,172 L491,160" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Holographic Wordmark Below -->
+  <text x="450" y="302" text-anchor="middle" class="sans" font-size="28" font-weight="800" letter-spacing="4.5" fill="url(#lWordGrad)" filter="url(#lGlow)">IT SUPPORT TOOLKIT</text>
+  <text x="450" y="325" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" letter-spacing="2.8" fill="#94A3B8">3D HOLOGRAPHIC CORE  •  100% PURE .BAT  •  L1 / L2 / L3</text>
+</svg>

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" width="100%" height="100%" role="img" aria-label="Animated system architecture and execution workflow diagram">
+  <defs>
+    <linearGradient id="bgA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05060D"/>
+      <stop offset="50%" stop-color="#0B0E24"/>
+      <stop offset="100%" stop-color="#130926"/>
+    </linearGradient>
+    <linearGradient id="nodeG" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141C3D"/>
+      <stop offset="100%" stop-color="#080B1A"/>
+    </linearGradient>
+    <linearGradient id="flowG" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5FF"/>
+      <stop offset="50%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <filter id="ag" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="6" y="6" width="1188" height="338" rx="22" fill="url(#bgA)" stroke="#38BDF8" stroke-opacity="0.30" stroke-width="1.5"/>
+
+  <!-- Title Strip -->
+  <text x="600" y="42" text-anchor="middle" class="mono" font-size="12" font-weight="700" letter-spacing="2" fill="#7DD3FC">EXECUTION PIPELINE  •  ZERO-TRUST SAFETY  •  CENTRALIZED LOGGING</text>
+
+  <!-- Connecting Pipeline Lines -->
+  <line x1="210" y1="158" x2="990" y2="158" stroke="url(#flowG)" stroke-width="3" stroke-opacity="0.35"/>
+  <!-- Animated Travelling Packets -->
+  <circle cx="210" cy="158" r="5" fill="#00F5FF" filter="url(#ag)">
+    <animate attributeName="cx" values="210;990" dur="3.6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="210" cy="158" r="4" fill="#C084FC" filter="url(#ag)">
+    <animate attributeName="cx" values="210;990" dur="3.6s" begin="1.8s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Node 1: Launcher -->
+  <g transform="translate(34,94)">
+    <rect x="0" y="0" width="194" height="128" rx="16" fill="url(#nodeG)" stroke="#00F5FF" stroke-opacity="0.65" stroke-width="1.5"/>
+    <text x="97" y="28" text-anchor="middle" class="mono" font-size="10.5" fill="#00F5FF">STAGE 01</text>
+    <text x="97" y="54" text-anchor="middle" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">Entrypoint</text>
+    <text x="97" y="78" text-anchor="middle" class="mono" font-size="10.5" fill="#CBD5E1">IT-Support-Toolkit.bat</text>
+    <text x="97" y="96" text-anchor="middle" class="mono" font-size="10.5" fill="#7DD3FC">IT-Support-GUI.bat</text>
+    <text x="97" y="114" text-anchor="middle" class="sans" font-size="11" fill="#64748B">Menu + Search [S]</text>
+  </g>
+
+  <!-- Node 2: Safety Gate -->
+  <g transform="translate(268,94)">
+    <rect x="0" y="0" width="194" height="128" rx="16" fill="url(#nodeG)" stroke="#A855F7" stroke-opacity="0.65" stroke-width="1.5"/>
+    <text x="97" y="28" text-anchor="middle" class="mono" font-size="10.5" fill="#C084FC">STAGE 02</text>
+    <text x="97" y="54" text-anchor="middle" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">Safety Gate</text>
+    <text x="97" y="78" text-anchor="middle" class="mono" font-size="10.5" fill="#CBD5E1">net session check</text>
+    <text x="97" y="96" text-anchor="middle" class="mono" font-size="10.5" fill="#E9D5FF">YES/Y confirm</text>
+    <text x="97" y="114" text-anchor="middle" class="sans" font-size="11" fill="#64748B">findstr allowlist</text>
+  </g>
+
+  <!-- Node 3: 15 Modules -->
+  <g transform="translate(502,94)">
+    <rect x="0" y="0" width="196" height="128" rx="16" fill="url(#nodeG)" stroke="#3B82F6" stroke-opacity="0.72" stroke-width="1.6"/>
+    <text x="98" y="28" text-anchor="middle" class="mono" font-size="10.5" fill="#60A5FA">STAGE 03</text>
+    <text x="98" y="54" text-anchor="middle" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">15 Modules</text>
+    <text x="98" y="78" text-anchor="middle" class="mono" font-size="10.5" fill="#CBD5E1">110 Standalone .bat</text>
+    <text x="98" y="96" text-anchor="middle" class="mono" font-size="10.5" fill="#93C5FD">01-Sys ... 15-Helpdesk</text>
+    <text x="98" y="114" text-anchor="middle" class="sans" font-size="11" fill="#64748B">Relative %~dp0 paths</text>
+  </g>
+
+  <!-- Node 4: Native Windows Binaries -->
+  <g transform="translate(738,94)">
+    <rect x="0" y="0" width="194" height="128" rx="16" fill="url(#nodeG)" stroke="#22D3EE" stroke-opacity="0.65" stroke-width="1.5"/>
+    <text x="97" y="28" text-anchor="middle" class="mono" font-size="10.5" fill="#22D3EE">STAGE 04</text>
+    <text x="97" y="54" text-anchor="middle" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">Win System32</text>
+    <text x="97" y="78" text-anchor="middle" class="mono" font-size="10.5" fill="#CBD5E1">reg • netsh • pnputil</text>
+    <text x="97" y="96" text-anchor="middle" class="mono" font-size="10.5" fill="#67E8F9">sfc • dism • typeperf</text>
+    <text x="97" y="114" text-anchor="middle" class="sans" font-size="11" fill="#64748B">Zero external runtimes</text>
+  </g>
+
+  <!-- Node 5: Logging & Exit Code -->
+  <g transform="translate(972,94)">
+    <rect x="0" y="0" width="194" height="128" rx="16" fill="url(#nodeG)" stroke="#10B981" stroke-opacity="0.68" stroke-width="1.5"/>
+    <text x="97" y="28" text-anchor="middle" class="mono" font-size="10.5" fill="#34D399">STAGE 05</text>
+    <text x="97" y="54" text-anchor="middle" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">Audit &amp; Logs</text>
+    <text x="97" y="78" text-anchor="middle" class="mono" font-size="10.5" fill="#CBD5E1">Logs\&lt;tool&gt;_ts.log</text>
+    <text x="97" y="96" text-anchor="middle" class="mono" font-size="10.5" fill="#6EE7B7">Exit Code 0 / 1 / 2</text>
+    <text x="97" y="114" text-anchor="middle" class="sans" font-size="11" fill="#64748B">Return to menu</text>
+  </g>
+
+  <!-- Return Feedback Loop -->
+  <path d="M1069,222 L1069,276 L131,276 L131,222" fill="none" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.6" stroke-dasharray="6 6"/>
+  <text x="600" y="298" text-anchor="middle" class="mono" font-size="11" fill="#94A3B8">LAST_STATUS &amp; ERRORLEVEL RETURNED TO CALLING MENU  •  COLOR &amp; TITLE AUTO-RESTORED</text>
+</svg>

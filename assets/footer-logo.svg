@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="100%" height="100%" role="img" aria-label="Animated futuristic footer banner for Windows IT Support Toolkit">
+  <defs>
+    <linearGradient id="bgFt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05060D"/>
+      <stop offset="50%" stop-color="#0D1029"/>
+      <stop offset="100%" stop-color="#17092B"/>
+    </linearGradient>
+    <linearGradient id="neonFt" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5FF" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#00F5FF"/>
+      <stop offset="50%" stop-color="#FFFFFF"/>
+      <stop offset="70%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="fgFt" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, monospace; }
+      @keyframes tw { 0%,100%{opacity:0.2;} 50%{opacity:1;} }
+      .s1 { animation: tw 3.0s infinite; }
+      .s2 { animation: tw 3.8s infinite 0.9s; }
+      .s3 { animation: tw 2.6s infinite 1.4s; }
+    </style>
+  </defs>
+
+  <rect x="6" y="6" width="1188" height="158" rx="20" fill="url(#bgFt)" stroke="#3B82F6" stroke-opacity="0.28" stroke-width="1.2"/>
+  <rect x="80" y="6" width="1040" height="2" fill="url(#neonFt)" filter="url(#fgFt)"/>
+
+  <circle class="s1" cx="140" cy="48" r="2" fill="#00F5FF"/>
+  <circle class="s2" cx="290" cy="126" r="1.8" fill="#C084FC"/>
+  <circle class="s3" cx="920" cy="44" r="2.2" fill="#38BDF8"/>
+  <circle class="s1" cx="1070" cy="124" r="1.9" fill="#00F5FF"/>
+
+  <!-- Mini 3D Diamond Terminal Logo -->
+  <g transform="translate(600,52)">
+    <polygon points="0,-24 22,-11 0,2 -22,-11" fill="#00F5FF" fill-opacity="0.9"/>
+    <polygon points="-22,-11 0,2 0,26 -22,13" fill="#1E3A8A"/>
+    <polygon points="22,-11 0,2 0,26 22,13" fill="#7C3AED"/>
+  </g>
+
+  <text x="600" y="106" text-anchor="middle" class="sans" font-size="20" font-weight="700" letter-spacing="1.2" fill="#F8FAFC">Engineered for Speed, Safety &amp; Zero-Dependency Reliability</text>
+  <text x="600" y="132" text-anchor="middle" class="mono" font-size="11.5" fill="#94A3B8">WINDOWS IT SUPPORT TOOLKIT v1.0.0  •  100% PURE BATCH (.BAT)  •  STAR THIS REPO IF IT SAVED YOU TIME</text>
+  <rect x="260" y="150" width="680" height="2" rx="1" fill="url(#neonFt)" opacity="0.6"/>
+</svg>
